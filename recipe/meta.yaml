@@ -3,7 +3,7 @@
 
 package:
   name: r-scrime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7d239a269846941dc74266178eb10251aa7769a57b12b108e20fda70a284da7b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
